@@ -1,0 +1,7 @@
+# NetBird Windows x64 runtime, version 0.74.7
+#
+# The MSI is the upstream NetBird release artifact. netbird.exe was extracted
+# from that signed MSI so Paseo Desktop can use a fixed resource path at runtime.
+# Both files are verified by packages/desktop/scripts/verify-netbird-assets.js.
+1BE9CE80767A728A8682BC3C114256B224B8D6657400AC031E458A05B5E5942D  netbird_installer_0.74.7_windows_amd64.msi
+F5A844F46F89B9B00F8AA3D6A9BB849D8218BA9DD67F6703B80076779A791D96  netbird.exe
